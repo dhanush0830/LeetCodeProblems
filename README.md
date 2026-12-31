@@ -345,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0572-subtree-of-another-tree) |
 | [0733-flood-fill](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
+| [0841-keys-and-rooms](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0872-leaf-similar-trees) |
 ## Breadth-First Search
 |  |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0199-binary-tree-right-side-view](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0226-invert-binary-tree) |
 | [0733-flood-fill](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0733-flood-fill) |
+| [0841-keys-and-rooms](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0841-keys-and-rooms) |
 ## Binary Tree
 |  |
 | ------- |
@@ -423,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0841-keys-and-rooms](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/dhanush0830/75DaysLeetCodeChallenge/tree/master/0997-find-the-town-judge) |
 ## Simulation
 |  |
